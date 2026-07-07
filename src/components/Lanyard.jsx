@@ -119,7 +119,7 @@ function Band({
     ang = new THREE.Vector3(),
     rot = new THREE.Vector3(),
     dir = new THREE.Vector3();
-  const segmentProps = { type: 'dynamic', canSleep: true, colliders: false, angularDamping: 4, linearDamping: 4 };
+  const segmentProps = { type: 'dynamic', canSleep: true, colliders: false, angularDamping: 8, linearDamping: 8 };
   const { nodes, materials } = useGLTF(cardGLB);
   const texture = useTexture(lanyardImage || lanyard);
   // useTexture must be called unconditionally; use a blank pixel when an image
@@ -201,9 +201,29 @@ function Band({
       dir.copy(vec).sub(state.camera.position).normalize();
       vec.add(dir.multiplyScalar(state.camera.position.length()));
       [card, j1, j2, j3, fixed].forEach(ref => ref.current?.wakeUp());
-      card.current?.setNextKinematicTranslation({ x: vec.x - dragged.x, y: vec.y - dragged.y, z: vec.z - dragged.z });
+      
+      // Calculate target position and clamp it so the card can't slide off-screen
+      let targetX = vec.x - dragged.x;
+      let targetY = vec.y - dragged.y;
+      let targetZ = vec.z - dragged.z;
+      
+      targetX = THREE.MathUtils.clamp(targetX, -5, 5);
+      targetY = THREE.MathUtils.clamp(targetY, -4, 5);
+      targetZ = THREE.MathUtils.clamp(targetZ, -3, 3);
+      
+      card.current?.setNextKinematicTranslation({ x: targetX, y: targetY, z: targetZ });
     }
     if (fixed.current) {
+      // Safety bounds check to prevent physics engine explosions from sliding card away
+      if (card.current) {
+        const trans = card.current.translation();
+        if (Math.abs(trans.x) > 12 || Math.abs(trans.y) > 12 || Math.abs(trans.z) > 10) {
+          card.current.setTranslation({ x: 0.2, y: 1.0, z: 0.0 }, true);
+          card.current.setLinvel({ x: 0, y: 0, z: 0 }, true);
+          card.current.setAngvel({ x: 0, y: 0, z: 0 }, true);
+        }
+      }
+
       [j1, j2].forEach(ref => {
         if (!ref.current.lerped) ref.current.lerped = new THREE.Vector3().copy(ref.current.translation());
         const clampedDistance = Math.max(0.1, Math.min(1, ref.current.lerped.distanceTo(ref.current.translation())));
