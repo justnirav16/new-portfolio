@@ -1,17 +1,4 @@
-/* ===== LightRays Background ===== */
-.rays-bg {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100vw;
-  height: 100vh;
-  z-index: 0;
-  pointer-events: none;
-}
-
-.rays-bg > .light-rays-container {
-  pointer-events: all;
-}
+/* ===== Background handled by VideoBackground component ===== */
 
 /* ===== Main App Layout ===== */
 .app {

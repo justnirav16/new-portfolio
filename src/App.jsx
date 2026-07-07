@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import LightRays from './components/LightRays';
+import VideoBackground from './components/VideoBackground';
 import LaserFlow from './components/LaserFlow';
 import SideRays from './components/SideRays';
 import './App.css';
@@ -125,21 +125,8 @@ export default function App() {
 
   return (
     <>
-      {/* LightRays Background */}
-      <div className="rays-bg">
-        <LightRays
-          raysOrigin="top-center"
-          raysColor="#ffffff"
-          raysSpeed={1.5}
-          lightSpread={0.8}
-          rayLength={1.2}
-          followMouse={true}
-          mouseInfluence={0.1}
-          noiseAmount={0.1}
-          distortion={0.05}
-          saturation={0.0}
-        />
-      </div>
+      {/* Video Background */}
+      <VideoBackground src="https://stream.mux.com/Aa02T7oM1wH5Mk5EEVDYhbZ1ChcdhRsS2m1NYyx4Ua1g.m3u8" />
 
       <div className="app" ref={pageRef}>
         {/* ===== Navbar ===== */}
