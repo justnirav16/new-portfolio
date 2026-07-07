@@ -277,8 +277,8 @@ export default function App() {
               <p className="about-text">
                 Dedicated and detail-oriented Marketplace Operations Executive and Web Designer 
                 with over 3 years of experience in managing online marketplaces, optimizing product 
-                listings, handling inventory, and designing responsive websites. Holds a Diploma in 
-                Engineering along with certifications in Cyber Security and Ethical Hacking. 
+                listings, handling inventory, and designing responsive websites. Holds certifications 
+                in Cyber Security and Ethical Hacking. 
                 Proficient in website management, marketplace operations, customer support, and 
                 digital tools. Passionate about delivering high-quality work, improving operational 
                 efficiency, and contributing to business growth.
@@ -385,9 +385,9 @@ export default function App() {
           <div className="section-inner">
             <div className="section-header reveal">
               <span className="section-label">✦ Credentials</span>
-              <h2 className="section-title">Education & Certifications</h2>
+              <h2 className="section-title">Certifications & Languages</h2>
               <p className="section-description">
-                Academic foundation and professional certifications that complement hands-on experience.
+                Professional certifications and language proficiencies that complement hands-on experience.
               </p>
             </div>
 
@@ -408,20 +408,13 @@ export default function App() {
                 </div>
               </div>
 
-              {/* Education + Languages */}
-              <div className="edu-card" id="education">
-                <div className="cert-edu-icon">🎓</div>
-                <h3 className="cert-edu-title">Education</h3>
-                <div className="cert-list">
-                  <div className="cert-item">
-                    <span className="cert-item-icon">✓</span>
-                    Diploma in Engineering
-                  </div>
-                </div>
-
-                <h3 className="cert-edu-title" style={{ marginTop: '2rem', fontSize: '1.1rem' }}>
-                  🗣️ Languages
-                </h3>
+              {/* Languages */}
+              <div className="edu-card" id="languages">
+                <div className="cert-edu-icon">🗣️</div>
+                <h3 className="cert-edu-title">Languages</h3>
+                <p className="about-text" style={{ fontSize: '0.9rem', marginBottom: '1.5rem', textAlign: 'left' }}>
+                  Fluent and conversational in the following languages:
+                </p>
                 <div className="languages-row">
                   <span className="language-badge">English</span>
                   <span className="language-badge">Hindi</span>
