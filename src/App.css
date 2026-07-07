@@ -1,5 +1,5 @@
-/* ===== FloatingLines Background ===== */
-.lines-bg {
+/* ===== LightRays Background ===== */
+.rays-bg {
   position: fixed;
   top: 0;
   left: 0;
@@ -9,7 +9,7 @@
   pointer-events: none;
 }
 
-.lines-bg > .floating-lines-container {
+.rays-bg > .light-rays-container {
   pointer-events: all;
 }
 

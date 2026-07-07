@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import FloatingLines from './components/FloatingLines';
+import LightRays from './components/LightRays';
 import LaserFlow from './components/LaserFlow';
 import SideRays from './components/SideRays';
 import './App.css';
@@ -125,17 +125,19 @@ export default function App() {
 
   return (
     <>
-      {/* FloatingLines Background */}
-      <div className="lines-bg">
-        <FloatingLines 
-          enabledWaves={['top', 'middle', 'bottom']}
-          lineCount={[15, 20, 25]}
-          lineDistance={[6, 5, 4]}
-          bendRadius={6.0}
-          bendStrength={-0.8}
-          interactive={true}
-          parallax={true}
-          linesGradient={['#ffffff', '#cccccc', '#999999', '#666666', '#333333', '#1c1c1c']}
+      {/* LightRays Background */}
+      <div className="rays-bg">
+        <LightRays
+          raysOrigin="top-center"
+          raysColor="#ffffff"
+          raysSpeed={1.5}
+          lightSpread={0.8}
+          rayLength={1.2}
+          followMouse={true}
+          mouseInfluence={0.1}
+          noiseAmount={0.1}
+          distortion={0.05}
+          saturation={0.0}
         />
       </div>
 
