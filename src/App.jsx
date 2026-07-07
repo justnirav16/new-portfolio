@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import Threads from './components/Threads';
 import LaserFlow from './components/LaserFlow';
 import SideRays from './components/SideRays';
@@ -497,6 +498,7 @@ export default function App() {
           </div>
         </footer>
       </div>
+      <Analytics />
     </>
   );
 }
