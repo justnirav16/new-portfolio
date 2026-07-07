@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import VideoBackground from './components/VideoBackground';
 import LaserFlow from './components/LaserFlow';
 import SideRays from './components/SideRays';
+import ProfileCard from './components/ProfileCard';
 import './App.css';
 
 /* ===== Scroll-reveal hook ===== */
@@ -172,64 +173,86 @@ export default function App() {
             />
           </div>
           <div className="hero-content">
-            <div className="hero-badge">
-              <span className="hero-badge-dot" />
-              Open to Opportunities
-            </div>
+            <div className="hero-grid">
+              <div className="hero-left-col">
+                <div className="hero-badge">
+                  <span className="hero-badge-dot" />
+                  Open to Opportunities
+                </div>
 
-            <h1 className="hero-title">
-              Nirav Patel<br />
-              <span className="hero-title-gradient">Marketplace Ops & Web Designer</span>
-            </h1>
+                <h1 className="hero-title">
+                  Nirav Patel<br />
+                  <span className="hero-title-gradient">Marketplace Ops & Web Designer</span>
+                </h1>
 
-            <p className="hero-subtitle">
-              Dedicated and detail-oriented professional with 3+ years of experience 
-              managing online marketplaces, optimizing product listings, and designing 
-              responsive, user-friendly websites.
-            </p>
+                <p className="hero-subtitle">
+                  Dedicated and detail-oriented professional with 3+ years of experience 
+                  managing online marketplaces, optimizing product listings, and designing 
+                  responsive, user-friendly websites.
+                </p>
 
-            <div className="hero-contact-row">
-              <a href="tel:+919327864696" className="hero-contact-item">
-                <span className="hero-contact-icon">📱</span>
-                +91 9327864696
-              </a>
-              <a href="mailto:patelnirav432001@gmail.com" className="hero-contact-item">
-                <span className="hero-contact-icon">✉️</span>
-                patelnirav432001@gmail.com
-              </a>
-              <span className="hero-contact-item">
-                <span className="hero-contact-icon">📍</span>
-                Gujarat, India
-              </span>
-            </div>
+                <div className="hero-contact-row">
+                  <a href="tel:+919327864696" className="hero-contact-item">
+                    <span className="hero-contact-icon">📱</span>
+                    +91 9327864696
+                  </a>
+                  <a href="mailto:patelnirav432001@gmail.com" className="hero-contact-item">
+                    <span className="hero-contact-icon">✉️</span>
+                    patelnirav432001@gmail.com
+                  </a>
+                  <span className="hero-contact-item">
+                    <span className="hero-contact-icon">📍</span>
+                    Gujarat, India
+                  </span>
+                </div>
 
-            <div className="hero-actions">
-              <a href="mailto:patelnirav432001@gmail.com" className="btn btn-primary" id="hero-cta-hire">
-                <span className="btn-icon">✦</span>
-                Hire Me
-              </a>
-              <a href="#experience" className="btn btn-secondary" id="hero-cta-work">
-                <span className="btn-icon">↓</span>
-                View My Work
-              </a>
-            </div>
+                <div className="hero-actions">
+                  <a href="mailto:patelnirav432001@gmail.com" className="btn btn-primary" id="hero-cta-hire">
+                    <span className="btn-icon">✦</span>
+                    Hire Me
+                  </a>
+                  <a href="#experience" className="btn btn-secondary" id="hero-cta-work">
+                    <span className="btn-icon">↓</span>
+                    View My Work
+                  </a>
+                </div>
 
-            <div className="hero-stats">
-              <div className="hero-stat">
-                <div className="hero-stat-value">3+</div>
-                <div className="hero-stat-label">Years Experience</div>
+                <div className="hero-stats">
+                  <div className="hero-stat">
+                    <div className="hero-stat-value">3+</div>
+                    <div className="hero-stat-label">Years Experience</div>
+                  </div>
+                  <div className="hero-stat">
+                    <div className="hero-stat-value">2</div>
+                    <div className="hero-stat-label">Certifications</div>
+                  </div>
+                  <div className="hero-stat">
+                    <div className="hero-stat-value">15+</div>
+                    <div className="hero-stat-label">Technical Skills</div>
+                  </div>
+                  <div className="hero-stat">
+                    <div className="hero-stat-value">3</div>
+                    <div className="hero-stat-label">Languages</div>
+                  </div>
+                </div>
               </div>
-              <div className="hero-stat">
-                <div className="hero-stat-value">2</div>
-                <div className="hero-stat-label">Certifications</div>
-              </div>
-              <div className="hero-stat">
-                <div className="hero-stat-value">15+</div>
-                <div className="hero-stat-label">Technical Skills</div>
-              </div>
-              <div className="hero-stat">
-                <div className="hero-stat-value">3</div>
-                <div className="hero-stat-label">Languages</div>
+              <div className="hero-right-col reveal">
+                <ProfileCard
+                  name="Nirav Patel"
+                  title="Marketplace Ops & Web Designer"
+                  handle="justnirav16"
+                  status="Online"
+                  contactText="Hire Me"
+                  avatarUrl="/avatar.jpg"
+                  showUserInfo={true}
+                  enableTilt={true}
+                  enableMobileTilt={false}
+                  onContactClick={() => {
+                    window.location.href = "mailto:patelnirav432001@gmail.com";
+                  }}
+                  behindGlowEnabled
+                  innerGradient="linear-gradient(145deg, rgba(15,15,15,0.7) 0%, rgba(30,30,30,0.8) 100%)"
+                />
               </div>
             </div>
           </div>
