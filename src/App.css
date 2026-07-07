@@ -1,5 +1,5 @@
-/* ===== Threads Background ===== */
-.threads-bg {
+/* ===== FloatingLines Background ===== */
+.lines-bg {
   position: fixed;
   top: 0;
   left: 0;
@@ -9,7 +9,7 @@
   pointer-events: none;
 }
 
-.threads-bg > .threads-container {
+.lines-bg > .floating-lines-container {
   pointer-events: all;
 }
 

@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import Threads from './components/Threads';
+import FloatingLines from './components/FloatingLines';
 import LaserFlow from './components/LaserFlow';
 import SideRays from './components/SideRays';
 import './App.css';
@@ -125,13 +125,17 @@ export default function App() {
 
   return (
     <>
-      {/* Threads Background */}
-      <div className="threads-bg">
-        <Threads
-          amplitude={1.2}
-          distance={0.3}
-          enableMouseInteraction={true}
-          color={[1, 1, 1]}
+      {/* FloatingLines Background */}
+      <div className="lines-bg">
+        <FloatingLines 
+          enabledWaves={['top', 'middle', 'bottom']}
+          lineCount={[15, 20, 25]}
+          lineDistance={[6, 5, 4]}
+          bendRadius={6.0}
+          bendStrength={-0.8}
+          interactive={true}
+          parallax={true}
+          linesGradient={['#ffffff', '#cccccc', '#999999', '#666666', '#333333', '#1c1c1c']}
         />
       </div>
 
