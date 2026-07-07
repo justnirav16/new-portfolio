@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import VideoBackground from './components/VideoBackground';
 import LaserFlow from './components/LaserFlow';
 import SideRays from './components/SideRays';
-import Lanyard from './components/Lanyard';
+import ProfileCard from './components/ProfileCard';
 import './App.css';
 
 /* ===== Scroll-reveal hook ===== */
@@ -237,12 +237,21 @@ export default function App() {
                 </div>
               </div>
               <div className="hero-right-col reveal">
-                <Lanyard
-                  position={[0, 0, 20]}
-                  gravity={[0, -40, 0]}
-                  frontImage="/avatar.jpg"
-                  backImage="/avatar.jpg"
-                  imageFit="cover"
+                <ProfileCard
+                  name="Nirav Patel"
+                  title="Marketplace Ops & Web Designer"
+                  handle="justnirav16"
+                  status="Online"
+                  contactText="Hire Me"
+                  avatarUrl="/avatar.jpg"
+                  showUserInfo={true}
+                  enableTilt={true}
+                  enableMobileTilt={false}
+                  onContactClick={() => {
+                    window.location.href = "mailto:patelnirav432001@gmail.com";
+                  }}
+                  behindGlowEnabled
+                  innerGradient="linear-gradient(145deg, rgba(15,15,15,0.7) 0%, rgba(30,30,30,0.8) 100%)"
                 />
               </div>
             </div>
