@@ -58,16 +58,16 @@ const experienceData = [
     ],
   },
   {
-    role: 'Web Designer',
+    role: 'Web Designer & AI Developer',
     icon: '🎨',
     iconClass: 'blue',
     tasks: [
       'Designed modern, responsive, and user-friendly websites.',
-      'Developed and maintained websites using HTML, CSS, and basic JavaScript.',
+      'Developed and maintained interactive web components using React, Vite, and WebGL.',
+      'Leveraged AI-assisted development tools (Cursor, Copilot, Gemini) to build, optimize, and deploy modern interfaces rapidly.',
       'Updated website content, banners, and landing pages.',
       'Improved website layout, navigation, and user experience.',
       'Ensured websites were mobile-friendly and optimized for performance.',
-      'Assisted in website maintenance and regular content updates.',
     ],
   },
 ];
@@ -96,6 +96,18 @@ const skillGroups = [
       { label: 'Basic JavaScript' },
       { label: 'Responsive Design' },
       { label: 'UI/UX Principles' },
+    ],
+  },
+  {
+    icon: '🤖',
+    title: 'AI & Modern Web',
+    tags: [
+      { label: 'AI-Powered Development', highlight: true },
+      { label: 'Prompt Engineering', highlight: true },
+      { label: 'AI API Integration' },
+      { label: 'React.js / Vite' },
+      { label: 'Three.js / WebGL' },
+      { label: 'AI Dev Tools (Gemini/Cursor)' },
     ],
   },
   {
@@ -182,13 +194,13 @@ export default function App() {
 
                 <h1 className="hero-title">
                   Nirav Patel<br />
-                  <span className="hero-title-gradient">Marketplace Ops & Web Designer</span>
+                  <span className="hero-title-gradient">Marketplace Ops & AI Web Developer</span>
                 </h1>
 
                 <p className="hero-subtitle">
                   Dedicated and detail-oriented professional with 3+ years of experience 
                   managing online marketplaces, optimizing product listings, and designing 
-                  responsive, user-friendly websites.
+                  responsive, AI-powered web applications.
                 </p>
 
                 <div className="hero-contact-row">
@@ -239,7 +251,7 @@ export default function App() {
               <div className="hero-right-col reveal">
                 <ProfileCard
                   name="Nirav Patel"
-                  title="Marketplace Ops & Web Designer"
+                  title="Marketplace Ops & AI Web Developer"
                   handle="justnirav16"
                   status="Online"
                   contactText="Hire Me"
@@ -285,12 +297,12 @@ export default function App() {
 
             <div className="about-card reveal">
               <p className="about-text">
-                Dedicated and detail-oriented Marketplace Operations Executive and Web Designer 
+                Dedicated and detail-oriented Marketplace Operations Executive and AI-Based Web Developer 
                 with over 3 years of experience in managing online marketplaces, optimizing product 
-                listings, handling inventory, and designing responsive websites. Holds certifications 
+                listings, handling inventory, and designing responsive, interactive web interfaces. Holds certifications 
                 in Cyber Security and Ethical Hacking. 
-                Proficient in website management, marketplace operations, customer support, and 
-                digital tools. Passionate about delivering high-quality work, improving operational 
+                Proficient in modern frontend architectures, AI-assisted development workflows, website management, 
+                and digital tools. Passionate about delivering high-quality work, improving operational 
                 efficiency, and contributing to business growth.
               </p>
 
