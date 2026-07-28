@@ -14,7 +14,12 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  opacity: 0.35; /* Dims the video so content on top remains legible */
-  filter: grayscale(100%) contrast(110%) brightness(80%); /* Enforces B&W theme constraint */
-  transition: opacity 0.5s ease;
+  opacity: 0; /* hidden until playing */
+  filter: grayscale(100%) contrast(110%) brightness(75%);
+  transition: opacity 1.2s ease;
+}
+
+/* Fade in once the video actually starts playing */
+.video-bg-el.video-bg-visible {
+  opacity: 0.38;
 }
