@@ -74,43 +74,6 @@ const experienceData = [
   },
 ];
 
-/* ===================================================
-   PROJECTS DATA — Add / edit your projects here!
-   Fields:
-     title       — Project name
-     description — Short description (1-2 sentences)
-     tags        — Tech stack tags shown as pills
-     liveUrl     — URL to live demo  (use '#' to hide button)
-     githubUrl   — URL to GitHub repo (use '#' to hide button)
-     emoji       — Icon shown on the card
-   =================================================== */
-const projectsData = [
-  {
-    title: 'Portfolio Website',
-    description: 'A modern monochrome portfolio built with React, Vite, and WebGL — featuring physics-based 3D components, HLS video background, and scroll-reveal animations.',
-    tags: ['React', 'Vite', 'WebGL', 'HLS', 'CSS'],
-    liveUrl: 'https://your-portfolio-url.vercel.app',
-    githubUrl: 'https://github.com/justnirav16/new-portfolio',
-    emoji: '🌐',
-  },
-  {
-    title: 'Marketplace Dashboard',
-    description: 'An operations dashboard for tracking seller accounts, product listings, inventory levels, and sales analytics across online marketplaces.',
-    tags: ['Excel', 'Data Analysis', 'Marketplace Ops'],
-    liveUrl: '#',
-    githubUrl: '#',
-    emoji: '📊',
-  },
-  {
-    title: 'AI Landing Page',
-    description: 'A responsive landing page for an AI product — built with AI-assisted tools (Cursor / Gemini) featuring modern glassmorphism design and animated sections.',
-    tags: ['HTML', 'CSS', 'JavaScript', 'AI Tools'],
-    liveUrl: '#',
-    githubUrl: '#',
-    emoji: '🤖',
-  },
-];
-
 const skillGroups = [
   {
     icon: '🛒',
@@ -189,7 +152,6 @@ export default function App() {
           </a>
           <div className={`nav-links ${isMenuOpen ? 'open' : ''}`}>
             <a href="#about" className="nav-link" onClick={closeMenu}>About</a>
-            <a href="#projects" className="nav-link" onClick={closeMenu}>Projects</a>
             <a href="#experience" className="nav-link" onClick={closeMenu}>Experience</a>
             <a href="#skills" className="nav-link" onClick={closeMenu}>Skills</a>
             <a href="#credentials" className="nav-link" onClick={closeMenu}>Credentials</a>
@@ -370,48 +332,6 @@ export default function App() {
                   <div className="about-highlight-sub">Data-Driven Decisions</div>
                 </div>
               </div>
-            </div>
-          </div>
-        </section>
-
-        {/* ===== Projects ===== */}
-        <section className="section" id="projects">
-          <div className="section-inner">
-            <div className="section-header reveal">
-              <span className="section-label">✦ Projects</span>
-              <h2 className="section-title">My Work</h2>
-              <p className="section-description">
-                A collection of projects I've built — from marketplace tools to AI-powered web apps.
-              </p>
-            </div>
-
-            <div className="projects-grid stagger-children">
-              {projectsData.map((project, i) => (
-                <div className="project-card" key={i} id={`project-${i}`}>
-                  <div className="project-card-top">
-                    <span className="project-emoji">{project.emoji}</span>
-                    <div className="project-links">
-                      {project.githubUrl && project.githubUrl !== '#' && (
-                        <a href={project.githubUrl} target="_blank" rel="noopener noreferrer" className="project-link-btn" title="GitHub">
-                          ⟨/⟩
-                        </a>
-                      )}
-                      {project.liveUrl && project.liveUrl !== '#' && (
-                        <a href={project.liveUrl} target="_blank" rel="noopener noreferrer" className="project-link-btn project-link-live" title="Live Demo">
-                          ↗
-                        </a>
-                      )}
-                    </div>
-                  </div>
-                  <h3 className="project-title">{project.title}</h3>
-                  <p className="project-desc">{project.description}</p>
-                  <div className="project-tags">
-                    {project.tags.map((tag, j) => (
-                      <span className="project-tag" key={j}>{tag}</span>
-                    ))}
-                  </div>
-                </div>
-              ))}
             </div>
           </div>
         </section>
