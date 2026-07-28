@@ -58,7 +58,7 @@ const experienceData = [
     ],
   },
   {
-    role: 'Web Designer & AI Developer',
+    role: 'Web Designer & AI Frontend Developer',
     icon: '🎨',
     iconClass: 'blue',
     tasks: [
@@ -194,7 +194,7 @@ export default function App() {
 
                 <h1 className="hero-title">
                   Nirav Patel<br />
-                  <span className="hero-title-gradient">Marketplace Ops & AI Web Developer</span>
+                  <span className="hero-title-gradient">Marketplace Ops & AI Frontend Developer</span>
                 </h1>
 
                 <p className="hero-subtitle">
@@ -251,7 +251,7 @@ export default function App() {
               <div className="hero-right-col reveal">
                 <ProfileCard
                   name="Nirav Patel"
-                  title="Marketplace Ops & AI Web Developer"
+                  title="Marketplace Ops & AI Frontend Developer"
                   handle="justnirav16"
                   status="Online"
                   contactText="Hire Me"
@@ -297,7 +297,7 @@ export default function App() {
 
             <div className="about-card reveal">
               <p className="about-text">
-                Dedicated and detail-oriented Marketplace Operations Executive and AI-Based Web Developer 
+                Dedicated and detail-oriented Marketplace Operations Executive and AI-Based Frontend Developer 
                 with over 3 years of experience in managing online marketplaces, optimizing product 
                 listings, handling inventory, and designing responsive, interactive web interfaces. Holds certifications 
                 in Cyber Security and Ethical Hacking. 
