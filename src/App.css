@@ -229,6 +229,17 @@
   animation: gradientShift 6s ease infinite;
 }
 
+.hero-title-vibe {
+  display: inline-block;
+  font-size: clamp(var(--fs-lg), 3vw, var(--fs-2xl));
+  font-style: italic;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  color: var(--color-text-secondary);
+  opacity: 0.75;
+  animation: fadeInUp 0.8s ease-out 0.4s both;
+}
+
 .hero-subtitle {
   font-size: clamp(var(--fs-base), 2.5vw, var(--fs-lg));
   color: var(--color-text-secondary);

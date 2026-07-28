@@ -197,12 +197,14 @@ export default function App() {
                 <h1 className="hero-title">
                   Nirav Patel<br />
                   <span className="hero-title-gradient">Marketplace Ops & AI Frontend Developer</span>
+                  <br />
+                  <span className="hero-title-vibe">✦ Vibe Coder</span>
                 </h1>
 
                 <p className="hero-subtitle">
                   Dedicated and detail-oriented professional with 3+ years of experience 
                   managing online marketplaces, optimizing product listings, and designing 
-                  responsive, AI-powered web applications.
+                  responsive, AI-powered web applications — and a proud <strong>Vibe Coder</strong> who builds fast, iterates boldly, and ships with style.
                 </p>
 
                 <div className="hero-contact-row">
