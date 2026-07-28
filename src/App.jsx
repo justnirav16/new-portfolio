@@ -45,6 +45,7 @@ function useScrolledNav() {
 const experienceData = [
   {
     role: 'Marketplace Operations Executive',
+    duration: '3 Years',
     icon: '📊',
     iconClass: 'purple',
     tasks: [
@@ -59,6 +60,7 @@ const experienceData = [
   },
   {
     role: 'Web Designer & AI Frontend Developer',
+    duration: '1.5 Years',
     icon: '🎨',
     iconClass: 'blue',
     tasks: [
@@ -351,6 +353,9 @@ export default function App() {
                     <div className="experience-role">
                       <span className={`experience-role-icon ${exp.iconClass}`}>{exp.icon}</span>
                       {exp.role}
+                      {exp.duration && (
+                        <span className="experience-duration">{exp.duration}</span>
+                      )}
                     </div>
                     <div className="experience-meta">Key Responsibilities</div>
                     <div className="experience-tasks">
